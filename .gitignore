@@ -1,0 +1,29 @@
+# Simulation outputs
+*.vcd
+*.vpd
+*.fsdb
+simv
+simv.daidir/
+csrc/
+DVEfiles/
+
+# Synthesis results
+results/
+WORK/
+*.log
+*.syn
+*.mr
+*.pvl
+*.pvs
+
+# ICC2 outputs
+*.ndm
+*.dlib
+*.block
+
+# PrimeTime outputs
+*.rpt
+
+# OS
+.DS_Store
+Thumbs.db
